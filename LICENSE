@@ -19,3 +19,13 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+This theme builds upon and incorporates elements from:
+- Catppuccin Palette (https://github.com/catppuccin)
+- Midnight Theme (https://github.com/refact0r/midnight-discord/)
+- EmojiReplace Theme (https://github.com/mwittrien/BetterDiscordAddons)
+- Radial Status (https://github.com/DiscordStyles/RadialStatus)
+
+Please respect the licenses of the original themes as well.
